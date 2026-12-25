@@ -1,6 +1,6 @@
 # Política de Privacidade do LogicDump
 
-**Última atualização:** 23 de dezembro de 2026
+**Última atualização:** 24 de dezembro de 2026
 
 **Responsável pelos dados:** LogicDump · **Contato:** contato@logicdump.com.br
 
@@ -29,6 +29,10 @@ No login com Google, pedimos apenas nome e e-mail. Não vemos a sua senha nem ac
 ## Dados mantidos no computador
 
 Conversas, memória, configurações e dados dos aplicativos ficam na pasta de dados do LogicDump. As chaves de API informadas no LogicDump ficam no Gerenciador de Credenciais do Windows. Chaves gravadas em arquivo por instalações anteriores são transferidas na abertura do programa; se o Windows recusar a gravação, a chave permanece no arquivo e o programa exibe um aviso.
+
+## Extensão do Themis para o Chrome
+
+A extensão é opcional e atua na Pasta Digital do e-SAJ e na página do processo no eproc. Quando você seleciona **Sincronizar no LogicDump**, ela usa a sessão que você abriu no tribunal para ler os dados do processo (número, partes, advogados e movimentações) e baixar os documentos. Esses dados são enviados ao Themis no próprio computador e **não são enviados ao responsável pelo LogicDump**. A senha e o certificado digital usados no tribunal não são solicitados nem armazenados pela extensão.
 
 ## Serviços que tratam os dados
 

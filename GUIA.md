@@ -59,6 +59,33 @@ A tecla `/` abre a lista completa. Ações que exigem autorização exibem um ca
 2. Nos aplicativos gratuitos, selecione **Instalar**.
 3. Nos aplicativos comerciais, indicados por **Requer liberação**, selecione **Copiar ID** e envie o ID da instalação para contato@logicdump.com.br. Após a liberação, verifique as atualizações novamente.
 
+## Extensão do Themis para o Chrome
+
+O Themis usa uma extensão do Google Chrome para baixar os autos no e-SAJ (TJSP, TJCE, TJMS, TJAC, TJAL e TJAM) e no eproc (TRF2, TRF4, TRF6 e tribunais estaduais e militares que usam o sistema). **A captura no eproc é experimental:** confira as peças importadas com as do tribunal. No eproc, as peças que só existem como página, em geral despachos e decisões, são convertidas em PDF a partir do texto, com indicação no rodapé; o documento original permanece no eproc. Áudio, vídeo e imagem não são baixados, e a extensão informa a quantidade. A extensão acompanha o aplicativo, não está na Chrome Web Store e é carregada manualmente. Processos de outras origens podem ser importados em PDF, sem a extensão.
+
+### Instalar a extensão
+
+1. No Themis, abra a aba **Processos**, selecione o ícone **Importar processo**, ao lado de Arquivados, e depois **Extensão do Chrome**.
+2. No Chrome, abra `chrome://extensions` e ative o **Modo do desenvolvedor**, que deve permanecer ativado.
+3. Selecione **Carregar sem compactação** e informe a pasta exibida pelo Themis.
+4. Aguarde o Themis exibir **Instalada e ativa**. A ligação com o Chrome é configurada automaticamente.
+
+### Baixar um processo
+
+1. No Chrome, entre no sistema do tribunal com o seu acesso. No e-SAJ, abra a **Pasta Digital** do processo; no eproc, abra a página do processo.
+2. Selecione **Sincronizar no LogicDump**, no alto da página, e aguarde a confirmação.
+3. O processo aparece na lista do Themis. Para buscar peças novas, repita a sincronização.
+
+### Atualizar a extensão
+
+A extensão acompanha as atualizações do Themis e se recarrega automaticamente quando a página do tribunal é aberta, nunca durante uma sincronização. Se a página solicitar, recarregue-a com F5. O **Modo do desenvolvedor** do Chrome deve permanecer ativado; sem ele, o Chrome desativa a extensão.
+
+Se o Themis exibir **Atualizar extensão do Chrome**, abra `chrome://extensions` e selecione o ícone de recarregar da **LogicDump Legal Bridge**. Esse procedimento é necessário uma única vez, para as extensões instaladas antes da atualização automática.
+
+### Dados da extensão
+
+A extensão usa a sessão aberta pelo usuário no tribunal e envia os autos ao Themis no próprio computador. O tratamento dos dados está descrito na [política de privacidade](PRIVACIDADE.md).
+
 ## Atualização e remoção
 
 As novas versões são indicadas no Catálogo Oficial. O desinstalador preserva a pasta `data` e os dados dos aplicativos; para removê-los, exclua a pasta após a desinstalação.
@@ -70,4 +97,6 @@ As novas versões são indicadas no Catálogo Oficial. O desinstalador preserva 
 | Provedor "Não detectado" | Inicie o Ollama ou o LM Studio e atualize a lista |
 | Nenhum modelo na lista | Atualize a lista e verifique a chave e a conexão |
 | Chave recusada | Gere uma nova chave no site do provedor |
+| Botão **Sincronizar no LogicDump** ausente | Verifique se a extensão está ativa em `chrome://extensions` e recarregue a página do tribunal |
+| Extensão informa "Themis Bridge Offline" | No Themis, abra **Importar processo → Extensão do Chrome**, que verifica e refaz a ligação. Se o aviso continuar, reinicie o Chrome |
 | Resposta local lenta | Use um modelo menor ou um serviço remoto |
