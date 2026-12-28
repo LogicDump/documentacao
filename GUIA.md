@@ -29,6 +29,16 @@ A configuração fica em **Configurações → Modelos de IA**.
 - **Locais:** o modelo padrão, Gemma 4, é baixado na instalação. Se ele não aparecer no chat, habilite-o em **Selecionar modelos**, na linha Local · LogicDump. Ollama e LM Studio são detectados quando estão em execução.
 - **Remotos:** requerem a chave de API do provedor, armazenada no Gerenciador de Credenciais do Windows. Em Configurações → Modelos de IA, o botão na linha do provedor abre a página em que a chave é criada. O texto e os anexos da conversa são enviados ao provedor selecionado.
 
+### Provedores de IA
+
+O quadro **Provedores de IA**, no alto da mesma tela, lista mais de 280 provedores em ordem de nome, com a opção de mostrar somente os que têm plano gratuito ou modelo de preço zero. Google Gemini, Groq e OpenRouter têm plano gratuito; preço zero no catálogo não garante gratuidade.
+
+1. Na linha do provedor, abra o site ou a página da chave e crie a chave.
+2. Selecione **Tenho a chave**, cole o código e selecione **Ativar**.
+3. O LogicDump habilita alguns modelos, que passam a aparecer no chat. Outros podem ser marcados na lista de provedores configurados.
+
+Em alguns provedores a lista de modelos é pública, e uma chave inválida só é percebida na primeira conversa. Limites, preços e tratamento dos dados são definidos por cada provedor. A lista vem do catálogo aberto [models.dev](https://models.dev).
+
 ### Criar a chave do Gemini
 
 A chave é criada em [aistudio.google.com/api-keys](https://aistudio.google.com/api-keys). O Google oferece um plano gratuito, com modelos e limites de uso definidos por ele, para maiores de 18 anos.
