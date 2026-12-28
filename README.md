@@ -20,7 +20,7 @@ O LogicDump administra modelos, permissões, credenciais e contexto. Os aplicati
 | Recurso | Descrição |
 |---|---|
 | **Modelos locais** | llama.cpp, Ollama e LM Studio. |
-| **Modelos remotos** | OpenAI, Anthropic, Google Gemini, OpenRouter e serviços compatíveis com a API da OpenAI, com credencial do usuário. |
+| **Modelos remotos** | Mais de 280 provedores, entre eles OpenAI, Anthropic, Google Gemini, Groq, OpenRouter e serviços compatíveis com a API da OpenAI, com credencial do usuário. |
 | **Arquivos** | Leitura, criação e edição na pasta vinculada à conversa. |
 | **Terminal** | Execução mediante aprovação de cada comando ou, por opção do usuário, automática por pasta. |
 | **Privacidade** | Substituição de identificadores, como CPF, nomes e telefones, antes do envio a provedores externos. A detecção não é infalível. |
@@ -38,6 +38,7 @@ Cada aplicativo é independente, com interface, dados e regras de domínio próp
 |---|---|
 | [**Mensagens**](https://logicdump.com.br/mensagens) | Cliente unificado de WhatsApp e Telegram. A conexão com o WhatsApp não é oficial. |
 | [**Office**](https://logicdump.com.br/office) | Integração da IA com os editores ArtCraft, instalados separadamente. |
+| [**Decisions**](https://logicdump.com.br/decisions) | Perguntas de sim ou não e de alternativas sobre vários textos de uma vez. |
 | [**AppStudio**](https://logicdump.com.br/appstudio) | Criação e teste de aplicativos para a plataforma. |
 | [**Firmware Studio**](https://logicdump.com.br/firmware-studio) | Desenvolvimento, compilação e gravação de firmware para ESP32 e ESP8266. |
 | [**TrainModel**](https://logicdump.com.br/trainmodel) | Treinamento local de modelos (LoRA/QLoRA) e exportação em GGUF. |
