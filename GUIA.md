@@ -35,7 +35,7 @@ O quadro **Provedores de IA**, no alto da mesma tela, lista mais de 280 provedor
 
 1. Na linha do provedor, abra o site ou a página da chave e crie a chave.
 2. Selecione **Tenho a chave**, cole o código e selecione **Ativar**.
-3. O LogicDump habilita alguns modelos, que passam a aparecer no chat e nos aplicativos que usam IA. Outros podem ser marcados na lista de provedores configurados.
+3. O LogicDump habilita alguns modelos, que passam a valer no chat e nos aplicativos, que usam IA ou podem ser usados por ela. Outros podem ser marcados na lista de provedores configurados.
 
 Em alguns provedores a lista de modelos é pública, e uma chave inválida só é percebida na primeira conversa. Limites, preços e tratamento dos dados são definidos por cada provedor. A lista vem do catálogo aberto [models.dev](https://models.dev).
 
