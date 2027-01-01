@@ -26,7 +26,7 @@ A identificação é opcional: **Agora não** fecha a tela. Os dados podem ser a
 
 A configuração fica em **Configurações → Modelos de IA**.
 
-- **Locais:** o modelo padrão, Gemma 4, é baixado na instalação. Se ele não aparecer no chat, habilite-o em **Selecionar modelos**, na linha Local · LogicDump. Ollama e LM Studio são detectados quando estão em execução.
+- **Locais:** o modelo padrão, Gemma 4, é baixado na instalação. Se ele não aparecer no chat, habilite-o em **Selecionar modelos**, na linha Local · LogicDump. Ollama e LM Studio são detectados quando estão em execução. O endereço do vLLM é informado na mesma tela.
 - **Remotos:** requerem a chave de API do provedor, armazenada no Gerenciador de Credenciais do Windows. Em Configurações → Modelos de IA, o botão na linha do provedor abre a página em que a chave é criada. O texto e os anexos da conversa são enviados ao provedor selecionado.
 
 ### Provedores de IA
@@ -59,9 +59,24 @@ No plano gratuito, o Google pode usar o conteúdo enviado para melhorar os produ
 | `/modelo` | Seleciona o modelo |
 | `/pasta` | Define a pasta de trabalho da conversa |
 | `/ferramentas` | Exibe as ferramentas disponíveis |
+| `/imagem` | Cria, altera ou combina imagens |
 | `/ajuda` | Exibe a ajuda |
 
 A tecla `/` abre a lista completa. Ações que exigem autorização exibem um cartão de aprovação com a operação solicitada.
+
+## Imagens
+
+Instale o modelo em **Configurações → Modelos de IA → Imagens**. O LogicDump indica o mais adequado à placa de vídeo. O download é de 5,2 GB (FLUX.2) ou 7,6 GB (FLUX.3). Sem placa de vídeo com memória suficiente, cada imagem pode levar vários minutos.
+
+- **Criar:** peça na conversa ou escreva `/imagem uma padaria ao amanhecer`.
+- **Alterar:** selecione **Editar** na imagem e descreva a mudança.
+- **Combinar:** anexe até três fotos e cite-as pelo número: `/imagem vista a modelo da imagem 1 com a jaqueta da imagem 2`. Duas fotos dão o melhor resultado.
+- **Tamanho:** `/imagem --16:9 ...` ou `/imagem --1920x1080 ...`. O máximo depende da placa de vídeo.
+- **Refinar (FLUX.3):** `/imagem --qualidade ...` leva cerca do dobro do tempo.
+
+A imagem é sempre gerada no computador, e as fotos anexadas ao `/imagem` não são enviadas ao modelo da conversa. Se o pedido for feito na conversa com um modelo remoto, o texto é enviado ao provedor desse modelo.
+
+O FLUX.3 tem licença própria, com condições para uso comercial e divulgação, mostradas antes do download. Use fotos de pessoas somente com autorização.
 
 ## Aplicativos
 

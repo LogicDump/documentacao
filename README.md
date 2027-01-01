@@ -19,7 +19,7 @@ O LogicDump administra modelos, permissões, credenciais e contexto. Os aplicati
 
 | Recurso | Descrição |
 |---|---|
-| **Modelos locais** | llama.cpp, Ollama e LM Studio. |
+| **Modelos locais** | llama.cpp, Ollama, LM Studio e vLLM. |
 | **Modelos remotos** | Mais de 280 provedores, entre eles OpenAI, Anthropic, Google Gemini, Groq, OpenRouter e serviços compatíveis com a API da OpenAI, com credencial do usuário. |
 | **Arquivos** | Leitura, criação e edição na pasta vinculada à conversa. |
 | **Terminal** | Execução mediante aprovação de cada comando ou, por opção do usuário, automática por pasta. |
