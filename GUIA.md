@@ -66,13 +66,18 @@ A tecla `/` abre a lista completa. Ações que exigem autorização exibem um ca
 
 ## Imagens
 
-Instale o modelo em **Configurações → Modelos de IA → Imagens**. O LogicDump indica o mais adequado à placa de vídeo. O download é de 5,2 GB (FLUX.2) ou 7,6 GB (FLUX.3). Sem placa de vídeo com memória suficiente, cada imagem pode levar vários minutos.
+Instale o modelo em **Configurações → Modelos de IA → Imagens**. O download é de 8,1 GB (FLUX.3). Sem placa de vídeo com memória suficiente, cada imagem pode levar vários minutos.
 
 - **Criar:** peça na conversa ou escreva `/imagem uma padaria ao amanhecer`.
 - **Alterar:** selecione **Editar** na imagem e descreva a mudança.
-- **Combinar:** anexe até três fotos e cite-as pelo número: `/imagem vista a modelo da imagem 1 com a jaqueta da imagem 2`. Duas fotos dão o melhor resultado.
+- **Combinar:** anexe até três fotos e cite-as pelo número: `/imagem vista a modelo da imagem 1 com a jaqueta da imagem 2`. Duas fotos dão o melhor resultado. O pedido também pode mudar o lugar e a pose: `..., em pé numa vitrine de loja`. A pose nem sempre é seguida na primeira tentativa.
 - **Tamanho:** `/imagem --16:9 ...` ou `/imagem --1920x1080 ...`. O máximo depende da placa de vídeo.
-- **Refinar (FLUX.3):** `/imagem --qualidade ...` leva cerca do dobro do tempo.
+- **Refinar:** `/imagem --qualidade ...` leva cerca do dobro do tempo.
+- **Copiar e salvar:** use os ícones abaixo da imagem. Clique nela para ampliar.
+
+Estampas, rendas, textos e mãos são redesenhados pelo modelo e podem sair diferentes da foto. Confira a imagem antes de usar.
+
+O LogicDump não cria nudez, cena sexual nem menor de idade com pouca roupa, e confere cada imagem no próprio computador antes de mostrá-la. A conferência pode errar. Lingerie e roupa de banho são aceitas em manequim, em modelo inventada ou só a peça, mas não na foto de uma pessoa. Se a modelo da foto foi criada por IA e não existe, acrescente `--modelo-ia` ao `/imagem`.
 
 A imagem é sempre gerada no computador, e as fotos anexadas ao `/imagem` não são enviadas ao modelo da conversa. Se o pedido for feito na conversa com um modelo remoto, o texto é enviado ao provedor desse modelo.
 
